@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEEPDIG</title>
+<meta name="theme-color" content="#0e0e0d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DEEPDIG">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+ <section class="view on" id="vPlayer">
+  <div>
+   <div class="video" id="video"><div class="ph" id="ph"><b id="phLabel"></b><span id="phCat"></span></div><div id="yt"></div></div>
+   <div class="np">
+    <h1 id="title"></h1>
+    <div class="ar" id="artist"></div>
+    <div class="ver" id="ver"></div>
+    <div class="prog" id="prog" role="slider" aria-label="Avanzamento" tabindex="0"><div class="bg"></div><div class="in" id="pIn"></div><div class="fg" id="pFg"></div><div class="knob" id="pK"></div></div>
+    <div class="times"><span id="tc">0:00</span><span id="introLbl"></span><span id="td">0:00</span></div>
+    <div class="ctrl">
+     <button id="prev" aria-label="Brano precedente"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+     <button id="back" class="sm" aria-label="Indietro 15 secondi">−15</button>
+     <button id="pp" class="big" aria-label="Play"><svg viewBox="0 0 24 24" id="ppIcon"><path d="M8 5v14l11-7z"/></svg></button>
+     <button id="fwd" class="sm" aria-label="Avanti 15 secondi">+15</button>
+     <button id="next" aria-label="Brano successivo"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="toggles">
+     <button class="chip" id="tIntro" aria-pressed="true">Salta intro <span id="introSec">0:45</span></button>
+     <button class="chip" id="tAuto" aria-pressed="true">Autoplay</button>
+     <button class="chip" id="tDrop" aria-pressed="false">Anteprima drop</button>
+    </div>
+    <div class="rate" id="rate">
+     <button data-v="3"><span>❤️</span>Da comprare</button>
+     <button data-v="2"><span>👍</span>Mi piace</button>
+     <button data-v="1"><span>😐</span>Indifferente</button>
+     <button data-v="0"><span>👎</span>Scarta</button>
+    </div>
+   </div>
+  </div>
+  <div class="rel" id="rel"></div>
+ </section>
+
+ <section class="view" id="vQueue">
+  <div class="vh"><h2>Coda</h2><p id="qInfo"></p></div>
+  <div id="queue"></div>
+  <div class="tools"><button id="reload">Aggiorna coda</button></div>
+ </section>
+
+ <section class="view" id="vLiked">
+  <div class="vh"><h2>Piaciuti</h2><p>Tutti i 👍 e ❤️</p></div>
+  <div id="liked"></div>
+ </section>
+
+ <section class="view" id="vCart">
+  <div class="vh"><h2>Carrello</h2><p>I ❤️ Da comprare</p></div>
+  <div id="cart"></div>
+  <div class="vh" style="margin-top:28px"><h2>Dati</h2><p>Voti salvati su questo telefono</p></div>
+  <div class="tools">
+   <button id="copyVotes">Copia voti per Claude</button>
+   <button id="exportJson">Esporta JSON</button>
+   <button id="exportCsv">Esporta carrello CSV</button>
+   <label for="imp">Importa JSON</label><input type="file" id="imp" accept=".json,application/json" hidden>
+  </div>
+ </section>
+</div>
+
+<nav>
+ <div id="mini"><div class="th" id="mTh"></div><div><b id="mT"></b><br><small id="mA"></small></div><button id="mPP" aria-label="Play/pausa"><svg viewBox="0 0 24 24" id="mIcon"><path d="M8 5v14l11-7z"/></svg></button><button id="mNext" aria-label="Successivo"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button></div>
+ <div class="tabs">
+  <button data-v="vPlayer" aria-current="page"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>Player</button>
+  <button data-v="vQueue"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Coda</button>
+  <button data-v="vLiked"><svg viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-7c1.5 0 2.5 1 2.2 2.6L12.6 10H19a1.8 1.8 0 0 1 1.8 2.1l-1.2 6.4A2 2 0 0 1 17.6 20H7"/></svg><span>Piaciuti <span class="badge" id="bL" hidden></span></span></button>
+  <button data-v="vCart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.4-1.1L21 8H6"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span>Carrello <span class="badge" id="bC" hidden></span></span></button>
+ </div>
+</nav>
+<div class="toast" id="toast"></div>
+<dialog id="dlg"><p id="dlgMsg"></p><textarea id="dlgTxt" readonly></textarea><div class="tools"><button id="dlgCopy">Copia</button><button id="dlgClose">Chiudi</button></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

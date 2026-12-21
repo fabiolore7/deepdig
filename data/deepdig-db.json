@@ -1,0 +1,573 @@
+{
+ "project": "DEEPDIG",
+ "version": "0.8",
+ "exported": "2026-12-20T20:29:20.632Z",
+ "ratingScale": {
+  "0": "Scarta",
+  "1": "Indifferente",
+  "2": "Mi piace",
+  "3": "Da comprare"
+ },
+ "references": [
+  {
+   "track": "Vincent Casanova – Unlimited Access (2026 Remix)",
+   "url": "https://music.youtube.com/watch?v=J8PIGP5_y_g",
+   "weight": "primary",
+   "note": "Riferimento d'origine. Match cosine.club precedente non confermato come remix 2026."
+  },
+  {
+   "track": "Kontrabanda.dj – It's Just Beginning (2009)",
+   "weight": "primary"
+  },
+  {
+   "track": "Juravlove – Brothers Back or Sassy",
+   "weight": "primary"
+  },
+  {
+   "track": "Morgan Page – Outside the City (Voltique Remix)",
+   "weight": "primary"
+  }
+ ],
+ "cosineReferencesFoundEarlier": [
+  "Kontrabanda.dj – It's Just Beginning",
+  "Morgan Page – Outside the City (Voltique Remix)",
+  "Vincent Casanova – Unlimited Access (versione non certa)",
+  "Reflex Blue – Camel Ride",
+  "Mike Shannon – Burbuja Azul",
+  "Random Factor – Convergence (John Tejada Remix)",
+  "Eden Burns – House Non Stop",
+  "Rekorder – Rekorder 9.2"
+ ],
+ "preferences": {
+  "more": [
+   "groove dominante e continuo",
+   "sonorità sexy, sensuali, notturne",
+   "bassi profondi ed elastici",
+   "ritmica tribale integrata",
+   "house sofisticata underground",
+   "vocal frammentati e dosati",
+   "texture elettroniche profonde"
+  ],
+  "less": [
+   "vocal house tradizionale",
+   "house commerciale",
+   "disco house convenzionale",
+   "ghetto house",
+   "microhouse troppo sperimentale",
+   "psichedelia dominante",
+   "tribal house troppo esplicita",
+   "afro house commerciale"
+  ],
+  "note": "Ipotesi, non esclusioni assolute."
+ },
+ "clusters": {
+  "A": {
+   "label": "Underground house contemporanea",
+   "tracks": [
+    "Miroloja",
+    "Huerta",
+    "DJ Pipe",
+    "Garrett David",
+    "Reflex Blue",
+    "Eden Burns"
+   ]
+  },
+  "B": {
+   "label": "Deep tech/tech house ipnotica",
+   "tracks": [
+    "Kontrabanda.dj",
+    "Mike Shannon",
+    "Rekorder",
+    "Random Factor",
+    "Morgan Page (Voltique Remix)",
+    "Morose"
+   ]
+  }
+ },
+ "algorithm": {
+  "version": "0.8",
+  "weights": {
+   "acousticLiked": 0.4,
+   "multiRefIntersection": 0.25,
+   "originalRefs": 0.2,
+   "distanceFromDisliked": 0.1,
+   "exploration": 0.05
+  },
+  "vinylFilter": "preferenziale, separato",
+  "notes": [
+   "dato acustico mancante != dissimilarità",
+   "peso basso a connessioni artista/label",
+   "intersezione multi-riferimento non sufficiente (Kruger Fingers)"
+  ]
+ },
+ "sessions": [
+  {
+   "session": "001",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Sweely – Around",
+     "rating": 1
+    },
+    {
+     "track": "Demuir – Werq. Feel. Gruv. Vogue.",
+     "rating": 1
+    },
+    {
+     "track": "The Trip – Don't Panic",
+     "rating": 1
+    },
+    {
+     "track": "DJOKO – Hooked On You",
+     "rating": 1
+    },
+    {
+     "track": "DJ Sneak – You Can't Hide From Your Bud",
+     "rating": 1
+    },
+    {
+     "track": "Mood II Swing – Do It Your Way",
+     "rating": 1
+    },
+    {
+     "track": "DJ Deeon – Freak Like Me",
+     "rating": 1
+    },
+    {
+     "track": "Cajmere – Percolator",
+     "rating": 1
+    },
+    {
+     "track": "DJ Steaw – Sky Hunt",
+     "rating": 1
+    },
+    {
+     "track": "Akufen – Deck The House",
+     "rating": 0
+    }
+   ],
+   "method": "genere/artista/label/descrizioni"
+  },
+  {
+   "session": "002",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Miroloja – Stella",
+     "rating": 2
+    },
+    {
+     "track": "Huerta – Steve's Limo Track",
+     "rating": 2
+    },
+    {
+     "track": "DJ Pipe – Mini Abstract",
+     "rating": 2
+    },
+    {
+     "track": "Traumer – Nectar",
+     "rating": 1
+    },
+    {
+     "track": "Alexandre Vázquez – Blue Bird",
+     "rating": 1
+    },
+    {
+     "track": "Liquid Earth – Lick Of Life (Just A Little Mix)",
+     "rating": 1
+    },
+    {
+     "track": "Vincent Casanova – Northern Lights",
+     "rating": 1
+    },
+    {
+     "track": "Däv – 100 Up",
+     "rating": 1
+    },
+    {
+     "track": "Janeret – Xpress",
+     "rating": 1
+    },
+    {
+     "track": "Vincent Casanova – Euphoria",
+     "rating": 1
+    }
+   ],
+   "method": "genere/artista/label/descrizioni"
+  },
+  {
+   "session": "003",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "DJ Pipe – Whirl Dee",
+     "rating": 2
+    },
+    {
+     "track": "DJ Pipe – Gallery Showcase",
+     "rating": 1
+    },
+    {
+     "track": "Huerta – Freak Emotion",
+     "rating": 1
+    },
+    {
+     "track": "Miroloja & Pauli – Escape",
+     "rating": 1
+    },
+    {
+     "track": "Gene On Earth – BHDD (Brown House Double Decker)",
+     "rating": 1
+    },
+    {
+     "track": "Sugar Free – Hazme Soñar",
+     "rating": 1
+    },
+    {
+     "track": "Voodoos & Taboos – Golden Age",
+     "rating": 1
+    },
+    {
+     "track": "Gene On Earth – Piranha Club",
+     "rating": 1
+    },
+    {
+     "track": "DJ Tjizza – Micro Twerker",
+     "rating": 1
+    },
+    {
+     "track": "Brennan – History",
+     "rating": 1
+    }
+   ],
+   "feedback": "Meno vocal e psichedelia, più sonorità sexy o tribali.",
+   "method": "genere/artista/label/descrizioni"
+  },
+  {
+   "session": "004",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Garrett David – Play2win",
+     "rating": 2
+    },
+    {
+     "track": "Morose – Holy Ghost",
+     "rating": 2
+    },
+    {
+     "track": "Pipe + Taslo – Realtime Bounce",
+     "rating": 1
+    },
+    {
+     "track": "Toman – De Bongo Man",
+     "rating": 1
+    },
+    {
+     "track": "Pipe + Taslo – Shake It",
+     "rating": 1
+    },
+    {
+     "track": "T. Jacques – Rub Down",
+     "rating": 1
+    },
+    {
+     "track": "Peace Division – Beatz In Peacez 1",
+     "rating": 1
+    },
+    {
+     "track": "Housey Doingz – Lonely Tribe",
+     "rating": 1
+    },
+    {
+     "track": "Two Right Wrongans – System Error",
+     "rating": 1
+    },
+    {
+     "track": "Shay dT & David King DJ – Macumba (Original Mix)",
+     "rating": 0
+    }
+   ],
+   "method": "genere/artista/label/descrizioni"
+  },
+  {
+   "session": "005",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Dave DK feat. Tigerskin – Volar (Original Mix)",
+     "rating": 1
+    },
+    {
+     "track": "Garrett David – Grow Up",
+     "rating": 1
+    },
+    {
+     "track": "Nectar – Mercurial Drums",
+     "rating": 1
+    },
+    {
+     "track": "Voltique – Whoop",
+     "rating": 1
+    },
+    {
+     "track": "Juravlove – Warm Gate",
+     "rating": 1
+    },
+    {
+     "track": "Ron Obvious – More Than This",
+     "rating": 1
+    },
+    {
+     "track": "Tino – Give That",
+     "rating": 1
+    },
+    {
+     "track": "Deep System – Radarscope",
+     "rating": 1
+    },
+    {
+     "track": "Alex Neri – The Wizard (Hot Funky Version)",
+     "rating": 1
+    },
+    {
+     "track": "Jimpster – Dangly Panther",
+     "rating": 1
+    }
+   ],
+   "method": "genere/artista/label/descrizioni"
+  },
+  {
+   "session": "006",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Reflex Blue – Camel Ride",
+     "rating": 2
+    },
+    {
+     "track": "Mike Shannon – Burbuja Azul",
+     "rating": 2
+    },
+    {
+     "track": "Random Factor – Convergence (John Tejada Remix)",
+     "rating": 2
+    },
+    {
+     "track": "LVCA & Pakzad – Zamora",
+     "rating": 1
+    },
+    {
+     "track": "Vince Void – Explorer",
+     "rating": 1
+    },
+    {
+     "track": "Barac – I Close My Eyes In Order To See",
+     "rating": 1
+    },
+    {
+     "track": "Stefan Tretau – Kawaii (Literon Remix)",
+     "rating": 1
+    },
+    {
+     "track": "Burnski – Monkey Hanging",
+     "rating": 1
+    },
+    {
+     "track": "Gabriel Ananda – Schnee",
+     "rating": 1
+    },
+    {
+     "track": "Lisene – Undercurrents (Sunset Mix)",
+     "rating": 1
+    }
+   ],
+   "method": "affinità acustica cosine.club"
+  },
+  {
+   "session": "007",
+   "status": "closed",
+   "tracks": [
+    {
+     "track": "Eden Burns – House Non Stop",
+     "rating": 2
+    },
+    {
+     "track": "Rekorder – Rekorder 9.2",
+     "rating": 2
+    },
+    {
+     "track": "Tanner Ross & KiloWatts – Kruger Fingers",
+     "rating": 1
+    },
+    {
+     "track": "Kirik – Shape Les (Iuly.B Remix)",
+     "rating": 1
+    },
+    {
+     "track": "Tim Green – Rhythm Acupuncture",
+     "rating": 1
+    },
+    {
+     "track": "Polder – 11th Floor",
+     "rating": 1
+    },
+    {
+     "track": "Phonique – Rich Man",
+     "rating": 1
+    },
+    {
+     "track": "Demi Riquísimo – Anxious Elephants (Asa Tate Remix)",
+     "rating": 1
+    },
+    {
+     "track": "Marc Antona – Sweet Peppers",
+     "rating": 1
+    },
+    {
+     "track": "LoSoul – West Side Horn",
+     "rating": 1
+    }
+   ],
+   "method": "affinità acustica cosine.club"
+  },
+  {
+   "session": "008",
+   "status": "pending",
+   "method": "cosine.club (punteggi non migrati)",
+   "tracks": [
+    {
+     "track": "René Breitbarth – Sunride",
+     "version": "Original (lato A)",
+     "label": "Treibstoff",
+     "cat": "Treibstoff 34",
+     "year": 2003,
+     "discogs": "https://www.discogs.com/release/159160",
+     "youtube": "https://www.youtube.com/watch?v=62ZTJMwG1Lc",
+     "price": "Storico Discogs: min $1.61 · mediana $4.30 · max $22.44",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Ziggy Kinder – Ribbon Twist",
+     "version": "Original (A1, 9:57)",
+     "label": "Ware",
+     "cat": "ware79",
+     "year": 2009,
+     "discogs": "https://www.discogs.com/release/1803690",
+     "youtube": "https://www.youtube.com/watch?v=ffy9CVmbHfo",
+     "price": "Storico Discogs: min $1.12 · mediana $3.30 · max $9.97",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "DJ Pipe – Lifestyle Guru",
+     "version": "Original (B2)",
+     "label": "Ghost Recs",
+     "cat": "GRECS001",
+     "year": 2021,
+     "discogs": "https://www.discogs.com/release/17656771",
+     "youtube": "https://www.youtube.com/watch?v=6JzfnDt5-Pc",
+     "price": "Storico Discogs: min $10.64 · mediana $26.60 · max $70.00",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Jamie Jones – The Capsule",
+     "version": "Original (lato A)",
+     "label": "Freak n' Chic",
+     "cat": "FNC17",
+     "year": 2006,
+     "discogs": "https://www.discogs.com/release/831519",
+     "youtube": "https://www.youtube.com/watch?v=hggGAH-Lk8Y",
+     "price": "Storico Discogs: min $2.97 · mediana $12.82 · max $41.38",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Ramadanman & Appleblim – Void 23",
+     "version": "Carl Craig Re-Edit (B1)",
+     "label": "Aus Music",
+     "cat": "AUS1031",
+     "year": 2010,
+     "discogs": "https://www.discogs.com/release/2571017",
+     "youtube": "https://www.youtube.com/watch?v=TJak95XokUc",
+     "price": "Storico Discogs: min $4.79 · mediana $8.97 · max $26.60",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Robert Dietz – Radio Raheem",
+     "version": "Original (A1)",
+     "label": "Truth Be Told",
+     "cat": "TBT001",
+     "year": 2015,
+     "discogs": "https://www.discogs.com/release/7022967",
+     "youtube": "https://www.youtube.com/watch?v=dwu8jp8nM_s",
+     "price": "Storico Discogs: min $3.72 · mediana $9.27 · max $20.00",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Traffic Signs – Hold It",
+     "version": "Original (lato B)",
+     "label": "Traffic Signs",
+     "cat": "TS4",
+     "year": 2005,
+     "discogs": "https://www.discogs.com/release/474723",
+     "youtube": "https://www.youtube.com/watch?v=3A97ZiEkE48",
+     "price": "Storico Discogs: min $2.66 · mediana $5.31 · max $10.53",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Djebali – Rave Vision",
+     "version": "Original (A1)",
+     "label": "TRMNL",
+     "cat": "TRMNL-003",
+     "year": 2022,
+     "discogs": "https://www.discogs.com/release/24585431",
+     "youtube": "https://www.youtube.com/watch?v=pIILffIOvEo",
+     "price": "Oye Records (Berlino) €17.95 · storico Discogs mediana $19.55",
+     "stock": "esaurito",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Iuly.B – Percutron",
+     "version": "Original (A1)",
+     "label": "Top Cut Records",
+     "cat": "TOPCUT001",
+     "year": 2022,
+     "discogs": "https://www.discogs.com/release/25130806",
+     "youtube": "https://www.youtube.com/watch?v=zTLdG29Y_aA",
+     "price": "Storico Discogs: min $16.12 · max $20.50",
+     "stock": "disponibile",
+     "rating": null,
+     "cosineScore": null
+    },
+    {
+     "track": "Call Super – All We Have Is Speed",
+     "version": "Original (lato A)",
+     "label": "Peach Discs",
+     "cat": "PEACH007",
+     "year": 2019,
+     "discogs": "https://www.discogs.com/release/13792925",
+     "youtube": "https://www.youtube.com/watch?v=l9C4klwxVdg",
+     "price": "Storico Discogs: min $9.57 · mediana $19.87 · max $42.89",
+     "stock": "usato",
+     "rating": null,
+     "cosineScore": null
+    }
+   ]
+  }
+ ],
+ "wantlist": []
+}

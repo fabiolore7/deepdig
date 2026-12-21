@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>DEEPDIG · Test AirPods</title>
+<style>
+body{margin:0;background:#0e0e0d;color:#eeebe4;font:16px/1.45 system-ui,sans-serif;padding:16px}
+h1{font-size:22px;margin:0 0 6px}p{color:#98958c;font-size:14px;margin:0 0 12px}
+#pl{aspect-ratio:16/9;width:100%;max-width:560px;background:#000;border-radius:8px;overflow:hidden}
+#pl iframe{width:100%;height:100%}
+.c{display:flex;gap:8px;margin:12px 0}
+button{background:#232320;color:inherit;border:1px solid #2f2e2a;border-radius:8px;min-height:48px;padding:0 16px;font:inherit}
+#now{font-weight:600;margin:8px 0}
+ol{color:#98958c;font-size:14px}
+#log{background:#191917;border-radius:8px;padding:10px;font:13px/1.4 ui-monospace,monospace;min-height:120px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<h1>Test cuffie · DEEPDIG</h1>
+<p>Premi Play, poi prova sulle AirPods: un tocco (play/pausa), doppio tocco (successivo), triplo tocco (precedente). Poi blocca lo schermo per 10 secondi. Nel registro qui sotto vedi quali comandi arrivano.</p>
+<div id="pl"><div id="yt"></div></div>
+<div id="now">–</div>
+<div class="c"><button id="prev">⏮</button><button id="pp">▶ Play</button><button id="next">⏭</button><button id="intro">Salta intro (0:45)</button></div>
+<div id="log"></div>
+<p style="margin-top:12px">Quando hai finito, copia il registro e incollalo nel thread.</p>
+<button id="copy">Copia registro</button>
+<script>
+{
+const Q=[["62ZTJMwG1Lc","René Breitbarth – Sunride"],["6JzfnDt5-Pc","DJ Pipe – Lifestyle Guru"],["TJak95XokUc","Ramadanman & Appleblim – Void 23 (Carl Craig Re-Edit)"]];
+let i=0,p=null,ready=false;const $=id=>document.getElementById(id);
+const log=m=>{$("log").textContent=new Date().toLocaleTimeString()+"  "+m+"\n"+$("log").textContent;};
+const meta=()=>{$("now").textContent=Q[i][1];if("mediaSession" in navigator&&window.MediaMetadata){try{navigator.mediaSession.metadata=new MediaMetadata({title:Q[i][1].split(" – ")[1],artist:Q[i][1].split(" – ")[0],album:"DEEPDIG"});}catch(e){}}};
+const go=k=>{i=(k+Q.length)%Q.length;meta();if(ready)p.loadVideoById(Q[i][0]);};
+window.onYouTubeIframeAPIReady=()=>{p=new YT.Player("yt",{videoId:Q[0][0],playerVars:{playsinline:1,rel:0},events:{
+ onReady:()=>{ready=true;log("player pronto");meta();},
+ onStateChange:e=>{const s={"-1":"non avviato",0:"finito",1:"in riproduzione",2:"in pausa",3:"buffering",5:"in coda"}[e.data];log("YouTube: "+s);$("pp").textContent=e.data===1?"❚❚ Pausa":"▶ Play";if(e.data===0)go(i+1);},
+ onError:e=>log("errore YouTube "+e.data)}});};
+const s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";document.head.appendChild(s);
+$("pp").onclick=()=>{if(!ready)return;p.getPlayerState()===1?p.pauseVideo():p.playVideo();};
+$("next").onclick=()=>{log("pulsante ⏭");go(i+1);};$("prev").onclick=()=>{log("pulsante ⏮");go(i-1);};
+$("intro").onclick=()=>{if(ready){p.seekTo(45,true);log("salto intro a 0:45");}};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("log").textContent);log("registro copiato");}catch(e){log("copia non riuscita: seleziona a mano");}};
+if("mediaSession" in navigator){for(const a of["play","pause","nexttrack","previoustrack","seekforward","seekbackward"]){try{navigator.mediaSession.setActionHandler(a,()=>{log("CUFFIE/blocco → "+a);if(a==="nexttrack")go(i+1);else if(a==="previoustrack")go(i-1);else if(a==="play"&&ready)p.playVideo();else if(a==="pause"&&ready)p.pauseVideo();});}catch(e){log("handler non supportato: "+a);}}log("Media Session disponibile");}else log("Media Session NON disponibile");
+document.addEventListener("visibilitychange",()=>log("pagina "+(document.hidden?"nascosta / schermo bloccato":"di nuovo visibile")));
+}
+</script>
+</body>
+</html>
