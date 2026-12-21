@@ -116,3 +116,4 @@ dialog textarea{width:100%;min-height:220px;background:var(--bg);color:var(--ink
 .qr button{border:1px solid var(--line);border-radius:6px;min-width:40px;min-height:34px;font-size:15px}
 .qr button[aria-pressed=true]{background:var(--pan2);border-color:var(--ink)}
 .qr button[aria-pressed=true][data-v="3"]{background:var(--acc);border-color:var(--acc)}
+.sub{font:600 13px/1 Archivo,sans-serif;color:var(--dim);margin:18px 0 4px}
