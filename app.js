@@ -159,8 +159,11 @@ function renderMini(){
 const thumb = t => `<div class="th" style="background:${col(t)} center/cover url('https://i.ytimg.com/vi/${esc(t.yt)}/default.jpg')"></div>`;
 function renderLists(){
   const up = st.tracks.map((t,k) => ({t,k})).filter(x => x.k >= st.i && rating(x.t.id) !== 0);
-  $("qInfo").textContent = `${up.length} in coda · ${st.source || ""}`;
-  $("queue").innerHTML = up.map(({t,k}) => `<div class="row ${k === st.i ? "now" : ""}">${thumb(t)}<div><b>${esc(t.title)}</b><small>${esc(t.artist)} · ${esc(t.label)} · ${t.year}</small><br><span class="why">${k === st.i ? "In riproduzione" : (rating(t.id) !== undefined ? LABEL[rating(t.id)] : "Da ascoltare")}</span></div><div class="act"><button data-go="${k}">▶</button></div></div>`).join("") || `<p class="empty">Coda finita: premi Aggiorna coda.</p>`;
+  $("qInfo").textContent = `${up.length} in coda`;
+  $("queue").innerHTML = up.map(({t,k}) => `<div class="row ${k === st.i ? "now" : ""}">${thumb(t)}<div><b>${esc(t.title)}</b><small>${esc(t.artist)} · ${esc(t.label)} · ${t.year}</small><div class="qr">${[3,2,1,0].map(v => `<button data-qr="${esc(t.id)}" data-v="${v}" aria-pressed="${rating(t.id) === v}" aria-label="${LABEL[v]}">${LABEL[v].split(" ")[0]}</button>`).join("")}</div></div><div class="act"><button data-go="${k}" aria-label="Riproduci">▶</button></div></div>`).join("") || `<p class="empty">Coda finita: premi Aggiorna coda.</p>`;
+  const ids = up.map(x => x.t.yt).slice(0, 50);
+  $("ytList").href = "https://www.youtube.com/watch_videos?video_ids=" + ids.join(",");
+  $("ytList").querySelector("small").textContent = `${ids.length} brani · senza pubblicità con il Premium, cuffie e schermo bloccato`;
   const liked = st.tracks.filter(t => rating(t.id) >= 2);
   $("liked").innerHTML = liked.map(t => `<div class="row">${thumb(t)}<div><b>${esc(t.title)}</b><small>${esc(t.artist)} · ${esc(t.cat)}</small><br><span class="why">${LABEL[rating(t.id)]}</span></div><div class="act"><button data-go="${st.tracks.indexOf(t)}">▶</button></div></div>`).join("") || `<p class="empty">Ancora vuoto: i brani votati 👍 o ❤️ arrivano qui.</p>`;
   const cart = st.tracks.filter(t => rating(t.id) === 3);
@@ -232,6 +235,8 @@ document.querySelector(".tabs").addEventListener("click", e => {
 });
 document.addEventListener("click", e => {
   const g = e.target.closest("[data-go]"); if (g) { go(+g.dataset.go, true); document.querySelector('.tabs button[data-v="vPlayer"]').click(); }
+  const qb = e.target.closest("[data-qr]");
+  if (qb) { const id = qb.dataset.qr, v = +qb.dataset.v; if (rating(id) === v) delete st.ratings[id]; else st.ratings[id] = {v, at:new Date().toISOString()}; save(); renderLists(); renderPlayer(); return; }
   const u = e.target.closest("[data-un]"); if (u) { st.ratings[u.dataset.un] = {v:2, at:new Date().toISOString()}; save(); renderLists(); renderPlayer(); toast("Tolto dal carrello, resta tra i Piaciuti"); }
 });
 document.addEventListener("keydown", e => {
