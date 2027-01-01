@@ -18,7 +18,8 @@
 "-liMlWTeTMg",
 493
 ]
-]
+],
+"cover": "s008-01"
 },
 "s008-02": {
 "rel": "",
@@ -45,7 +46,8 @@
 "fA-7FzwjsYk",
 428
 ]
-]
+],
+"cover": "s008-02"
 },
 "s008-03": {
 "rel": "",
@@ -78,7 +80,8 @@
 "6JzfnDt5-Pc",
 379
 ]
-]
+],
+"cover": "s008-03"
 },
 "753577-jamie-jones-2-the-capsule": {
 "rel": "The Capsule EP",
@@ -105,7 +108,8 @@
 "vnc2ZQt6zx8",
 481
 ]
-]
+],
+"cover": "753577"
 },
 "s008-05": {
 "rel": "",
@@ -126,7 +130,8 @@
 "TJak95XokUc",
 549
 ]
-]
+],
+"cover": "s008-05"
 },
 "s008-06": {
 "rel": "",
@@ -159,7 +164,8 @@
 "7kK5esG7oZk",
 360
 ]
-]
+],
+"cover": "s008-06"
 },
 "s008-07": {
 "rel": "",
@@ -180,7 +186,8 @@
 "3A97ZiEkE48",
 437
 ]
-]
+],
+"cover": "s008-07"
 },
 "s008-08": {
 "rel": "",
@@ -207,7 +214,8 @@
 "W8PJcV7DdV8",
 467
 ]
-]
+],
+"cover": "s008-08"
 },
 "s008-09": {
 "rel": "Percutron EP",
@@ -240,7 +248,8 @@
 "",
 438
 ]
-]
+],
+"cover": "s008-09"
 },
 "s008-10": {
 "rel": "",
@@ -261,7 +270,8 @@
 "Jc6u2MXgMQw",
 497
 ]
-]
+],
+"cover": "s008-10"
 },
 "778550-neighbour-tech-romance": {
 "rel": "Go Ahead EP",
@@ -294,7 +304,8 @@
 "CzpELPvfRe8",
 330
 ]
-]
+],
+"cover": "778550"
 },
 "139416-magda-oblivicleas": {
 "rel": "",
@@ -327,7 +338,8 @@
 "LJ_jwO9vA5E",
 342
 ]
-]
+],
+"cover": "139416"
 },
 "5622844-raveld-panache": {
 "rel": "Synapse EP",
@@ -360,7 +372,8 @@
 "pHzy2xurjBY",
 450
 ]
-]
+],
+"cover": "5622844"
 },
 "759687-ion-ludwig-concave-haldon": {
 "rel": "Blood Source EP",
@@ -381,7 +394,8 @@
 "UAmmD7jJkCY",
 745
 ]
-]
+],
+"cover": "759687"
 },
 "53473-mesak-get-sum-bang": {
 "rel": "Pak Bang",
@@ -414,7 +428,8 @@
 "EBfY72sXXhk",
 284
 ]
-]
+],
+"cover": "53473"
 },
 "1356743-candy-csonka-and-chris-delay-faces": {
 "rel": "Candymachine (Part 1)",
@@ -435,7 +450,8 @@
 "giYWaqYIWYU",
 430
 ]
-]
+],
+"cover": "1356743"
 },
 "1621983-loop-exposure-whos-the-wolfman": {
 "rel": "Manger Bouger",
@@ -468,7 +484,8 @@
 "KB6ryIZ_iAI",
 399
 ]
-]
+],
+"cover": "1621983"
 },
 "284884-oxia-lost-memory": {
 "rel": "Lost Memory EP",
@@ -489,6 +506,7 @@
 "9seH6A0eHfw",
 430
 ]
-]
+],
+"cover": "284884"
 }
 }
