@@ -7,3 +7,4 @@ Player basato su YouTube (con l'app aperta), coda continua, voti, Piaciuti, Carr
 - `queue.json`: la coda dei brani, aggiornata da Claude in base ai voti.
 - `data/deepdig-db.json`: storico completo delle valutazioni (sessioni 001–008).
 - `test-airpods.html`: pagina di prova dei comandi delle cuffie su iPhone.
+- `prova/`: nuova interfaccia in prova (EP completo per ogni disco, flusso visivo). Legge `queue.json` e `prova/eps.json`, non tocca l'app principale.
