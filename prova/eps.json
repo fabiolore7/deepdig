@@ -1,0 +1,512 @@
+{
+"s008-01": {
+"rel": "",
+"label": "Treibstoff",
+"cat": "Treibstoff 34",
+"year": 2003,
+"main": 0,
+"tracks": [
+[
+"A",
+"Sunride",
+"62ZTJMwG1Lc",
+412
+],
+[
+"B",
+"Jungle Bells",
+"-liMlWTeTMg",
+493
+]
+],
+"cover": "s008-01"
+},
+"s008-02": {
+"rel": "",
+"label": "Ware",
+"cat": "ware79",
+"year": 2009,
+"main": 0,
+"tracks": [
+[
+"A1",
+"Ribbon Twist",
+"ffy9CVmbHfo",
+597
+],
+[
+"B1",
+"Hello, Android",
+"-P58X4E8B1M",
+385
+],
+[
+"B2",
+"Boost Express",
+"fA-7FzwjsYk",
+428
+]
+],
+"cover": "s008-02"
+},
+"s008-03": {
+"rel": "",
+"label": "Ghost Recs",
+"cat": "GRECS001",
+"year": 2021,
+"main": 3,
+"tracks": [
+[
+"A1",
+"Pressure Station",
+"YAIxMZR3Ds0",
+371
+],
+[
+"A2",
+"Active Society",
+"IjR2nVUSfCY",
+367
+],
+[
+"B1",
+"Maximum Taste",
+"G0bZGEuLe2g",
+381
+],
+[
+"B2",
+"Lifestyle Guru",
+"6JzfnDt5-Pc",
+379
+]
+],
+"cover": "s008-03"
+},
+"753577-jamie-jones-2-the-capsule": {
+"rel": "The Capsule EP",
+"label": "Freak n' Chic",
+"cat": "FNC17",
+"year": 2006,
+"main": 0,
+"tracks": [
+[
+"A",
+"The Capsule",
+"hggGAH-Lk8Y",
+399
+],
+[
+"B1",
+"Are You Sudated",
+"bGvjOkxCxN8",
+372
+],
+[
+"B2",
+"It's Scary Down Here",
+"vnc2ZQt6zx8",
+481
+]
+],
+"cover": "753577"
+},
+"s008-05": {
+"rel": "",
+"label": "Aus Music",
+"cat": "AUS1031",
+"year": 2010,
+"main": 1,
+"tracks": [
+[
+"A",
+"Void 23",
+"edA_TtsUWjU",
+548
+],
+[
+"B1",
+"Void 23 (Carl Craig Re-Edit)",
+"TJak95XokUc",
+549
+]
+],
+"cover": "s008-05"
+},
+"s008-06": {
+"rel": "",
+"label": "Truth Be Told",
+"cat": "TBT001",
+"year": 2015,
+"main": 0,
+"tracks": [
+[
+"A1",
+"Radio Raheem",
+"dwu8jp8nM_s",
+408
+],
+[
+"A2",
+"C.A.C.",
+"gRApAeyGmK4",
+357
+],
+[
+"B1",
+"7 Turn Arounds feat. Eddie Fowlkes",
+"G4L2fnQGFaw",
+395
+],
+[
+"B2",
+"Orion feat. Markus Fix",
+"7kK5esG7oZk",
+360
+]
+],
+"cover": "s008-06"
+},
+"s008-07": {
+"rel": "",
+"label": "Traffic Signs",
+"cat": "TS4",
+"year": 2005,
+"main": 1,
+"tracks": [
+[
+"A",
+"Infiltrate",
+"NWXafoUoZ7A",
+436
+],
+[
+"B",
+"Hold It",
+"3A97ZiEkE48",
+437
+]
+],
+"cover": "s008-07"
+},
+"s008-08": {
+"rel": "",
+"label": "TRMNL",
+"cat": "TRMNL-003",
+"year": 2022,
+"main": 0,
+"tracks": [
+[
+"A1",
+"Rave Vision",
+"pIILffIOvEo",
+422
+],
+[
+"B1",
+"Line 56",
+"nKS1HnzAc6A",
+422
+],
+[
+"B2",
+"Cotton Candy",
+"W8PJcV7DdV8",
+467
+]
+],
+"cover": "s008-08"
+},
+"s008-09": {
+"rel": "Percutron EP",
+"label": "Top Cut Records",
+"cat": "TOPCUT001",
+"year": 2022,
+"main": 0,
+"tracks": [
+[
+"A1",
+"Percutron",
+"zTLdG29Y_aA",
+435
+],
+[
+"A2",
+"Booster",
+"2fOUmwszXKY",
+429
+],
+[
+"B1",
+"Tell Me",
+"",
+430
+],
+[
+"B2",
+"Devil Inside",
+"",
+438
+]
+],
+"cover": "s008-09"
+},
+"s008-10": {
+"rel": "",
+"label": "Peach Discs",
+"cat": "PEACH007",
+"year": 2019,
+"main": 0,
+"tracks": [
+[
+"A",
+"All We Have Is Speed",
+"l9C4klwxVdg",
+535
+],
+[
+"B",
+"All We Have Is Glue",
+"Jc6u2MXgMQw",
+497
+]
+],
+"cover": "s008-10"
+},
+"778550-neighbour-tech-romance": {
+"rel": "Go Ahead EP",
+"label": "Agave Records",
+"cat": "AGAVE0822",
+"year": 2008,
+"main": 3,
+"tracks": [
+[
+"A1",
+"Go Ahead",
+"-ZviX6I3yAk",
+365
+],
+[
+"A2",
+"Make It Don't Fake It",
+"",
+0
+],
+[
+"B1",
+"Ordinary Unusual",
+"uKLbMQu0ey8",
+328
+],
+[
+"B2",
+"Tech Romance",
+"CzpELPvfRe8",
+330
+]
+],
+"cover": "778550"
+},
+"139416-magda-oblivicleas": {
+"rel": "",
+"label": "M_nus",
+"cat": "MINUS 35",
+"year": 2005,
+"main": 3,
+"tracks": [
+[
+"A1",
+"48 Hour Crack In Your Bass",
+"DLJ7glwlWQM",
+444
+],
+[
+"A2",
+"Lockjaw",
+"8d9ZM8hYRkQ",
+356
+],
+[
+"B1",
+"Panna Cotta Eyes",
+"a0bejQoOYqw",
+334
+],
+[
+"B2",
+"Oblivicleas",
+"LJ_jwO9vA5E",
+342
+]
+],
+"cover": "139416"
+},
+"5622844-raveld-panache": {
+"rel": "Synapse EP",
+"label": "Winder Records",
+"cat": "WINDER09",
+"year": 2022,
+"main": 1,
+"tracks": [
+[
+"A1",
+"Synapse",
+"rl8wcEZcI8M",
+461
+],
+[
+"A2",
+"Panache",
+"NFZ9iGhaU_0",
+462
+],
+[
+"B1",
+"The Night Before",
+"5oeC1IjozeY",
+463
+],
+[
+"B2",
+"Tidals",
+"pHzy2xurjBY",
+450
+]
+],
+"cover": "5622844"
+},
+"759687-ion-ludwig-concave-haldon": {
+"rel": "Blood Source EP",
+"label": "Quagmire",
+"cat": "Qua001",
+"year": 2007,
+"main": 1,
+"tracks": [
+[
+"A",
+"Q Of Munich",
+"xJOM864rQxs",
+695
+],
+[
+"B",
+"Concave Haldon",
+"UAmmD7jJkCY",
+745
+]
+],
+"cover": "759687"
+},
+"53473-mesak-get-sum-bang": {
+"rel": "Pak Bang",
+"label": "Klakson",
+"cat": "Klakson 14",
+"year": 2006,
+"main": 0,
+"tracks": [
+[
+"A1",
+"Get Sum Bang",
+"qK7KldfwBBo",
+301
+],
+[
+"A2",
+"Homma Pyki",
+"hkuvPl5VgwE",
+248
+],
+[
+"B1",
+"Ondspiral",
+"_Sh-fH1P9yY",
+413
+],
+[
+"B2",
+"Pak Track",
+"EBfY72sXXhk",
+284
+]
+],
+"cover": "53473"
+},
+"1356743-candy-csonka-and-chris-delay-faces": {
+"rel": "Candymachine (Part 1)",
+"label": "Unleash",
+"cat": "UNLEASH 021",
+"year": 2006,
+"main": 0,
+"tracks": [
+[
+"A",
+"Faces",
+"9qOjcio2H_Q",
+445
+],
+[
+"B",
+"Indicia",
+"giYWaqYIWYU",
+430
+]
+],
+"cover": "1356743"
+},
+"1621983-loop-exposure-whos-the-wolfman": {
+"rel": "Manger Bouger",
+"label": "Rakya Records",
+"cat": "ZORA002",
+"year": 2017,
+"main": 2,
+"tracks": [
+[
+"A1",
+"Manger Bouger",
+"7WcddqpLcvY",
+394
+],
+[
+"A2",
+"Bonnebosq Collector",
+"RQ-djWZrZGY",
+378
+],
+[
+"B1",
+"Who's The Wolfman",
+"36Sa4ZEgDaw",
+391
+],
+[
+"B2",
+"Who's The Wolfman (TC Studio Remix)",
+"KB6ryIZ_iAI",
+399
+]
+],
+"cover": "1621983"
+},
+"284884-oxia-lost-memory": {
+"rel": "Lost Memory EP",
+"label": "GoodLife",
+"cat": "GL030",
+"year": 2007,
+"main": 1,
+"tracks": [
+[
+"A1",
+"12 Years Later",
+"4ywa5x_awEY",
+431
+],
+[
+"B1",
+"Lost Memory",
+"9seH6A0eHfw",
+430
+]
+],
+"cover": "284884"
+}
+}
